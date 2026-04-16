@@ -1,0 +1,8 @@
+{
+  "name": "Vocman concierge",
+  "description": "A chatbot that gathers user information (name, address, city, pin, country) through conversation and voice input, automatically filling a form in real-time.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}

@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;600;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-serif: "Georgia", serif;
+  
+  --color-bg: #0a0a0c;
+  --color-surface: #16161a;
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-accent: #d4af37;
+  --color-text-main: #e0e0e0;
+  --color-text-dim: #8e8e93;
+}
+
+@layer base {
+  body {
+    @apply bg-bg text-text-main font-sans;
+  }
+}
